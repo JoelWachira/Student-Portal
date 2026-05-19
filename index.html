@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Portal</title>
+    <!-- Linking the external stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>🎓 Student Information Portal</h2>
+
+        <!-- Auth Card -->
+        <div id="auth-section" class="card">
+            <h3>Login</h3>
+            <div class="form-group">
+                <input type="text" id="username" placeholder="Username">
+            </div>
+            <div class="form-group">
+                <input type="password" id="password" placeholder="Password">
+            </div>
+            <button class="btn btn-primary" onclick="login()">Login</button>
+        </div>
+
+        <!-- Student Dashboard -->
+        <div id="student-dashboard" class="card hidden">
+            <h3>Welcome, Student!</h3>
+            <h4>Your Enrolled Courses</h4>
+            <div class="table-responsive">
+                <table id="courses-table">
+                    <thead>
+                        <tr>
+                            <th>Code</th>
+                            <th>Course</th>
+                            <th>Semester</th>
+                            <th>Grade</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <br>
+            <button class="btn btn-danger" onclick="logout()">Logout</button>
+        </div>
+
+        <!-- Admin Dashboard -->
+        <div id="admin-dashboard" class="card hidden">
+            <h3>Welcome, Administrator!</h3>
+            <h4>Enroll a Student in a Course</h4>
+            <div class="form-group">
+                <input type="number" id="enroll-student-id" placeholder="Student ID">
+            </div>
+            <div class="form-group">
+                <input type="number" id="enroll-course-id" placeholder="Course ID">
+            </div>
+            <div class="form-group">
+                <input type="text" id="enroll-semester" placeholder="Semester (e.g., Fall2026)">
+            </div>
+            <button class="btn btn-primary" onclick="enrollStudent()">Process Enrollment</button>
+            <br><br>
+            <button class="btn btn-danger" onclick="logout()">Logout</button>
+        </div>
+    </div>
+
+    <!-- Linking the external JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
